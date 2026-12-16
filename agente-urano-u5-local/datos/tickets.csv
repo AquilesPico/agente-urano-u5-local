@@ -1,0 +1,5 @@
+equipo,operador,tipo,prioridad,descripcion,estatus
+EQ-0043,Luis,falla de hardware,alta,Testigo de motor encendido,Nuevo
+EQ-0044,María,diagnóstico,media,Revisión de rutina,Nuevo
+EQ-0045,Pedro,falla de hardware,alta,Disco duro no detectado,Nuevo
+EQ-0046,Ana,diagnóstico,baja,Limpieza de ventilador,Nuevo
